@@ -16,6 +16,7 @@ experimental:
   quic-go-disable-gso: false
   quic-go-disable-ecn: false
   dialer-ip4p-convert: false
+  ignore-resolve-fail: true
 
 external-ui-url: "https://github.com/MetaCubeX/metacubexd/archive/refs/heads/gh-pages.zip"
 geodata-mode: true
@@ -75,7 +76,7 @@ tun:
 sniffer:
   enable: true
   force-dns-mapping: true
-  parse-pure-ip: true
+  parse-pure-ip: false
   override-destination: true
   sniff:
     HTTP:
